@@ -17,7 +17,7 @@ This makes one from any word. Type a name, get its pattern, save it as an SVG or
 
 ## Try It
 
-Download this repository and open `index.html`. There's nothing to install.
+**[Open the Rosette Maker](https://kryptokap.github.io/banknote-rosette-maker/)** in your browser. There's nothing to install. You can also download this repository and open `index.html`, which works offline.
 
 You can change the number of rings, the lines in each ring, the thickness and the three colors. The same word and settings always give the same picture, so you can throw the file away and make it again later.
 
@@ -65,6 +65,6 @@ Run `node test.js`. It checks that a word always gives the same pattern, that 2,
 
 ## Why a Crypto Site Made This
 
-[KryptoKap](https://kryptokap.com/) looks like a banknote on purpose, with a rosette turning behind the numbers on its front page. People who like the look can also [print their own crypto note](https://kryptokap.com/mint/) there.
+[KryptoKap](https://kryptokap.com/) looks like a banknote on purpose, with a rosette turning behind the numbers on its front page. If you like the look, see [today's crypto market drawn as a banknote](https://kryptokap.com/note/).
 
 MIT License. Use it anywhere, including paid work. Found a bug? Open an issue.
