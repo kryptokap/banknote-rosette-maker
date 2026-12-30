@@ -1,0 +1,12 @@
+const assert = require('assert');
+const { rosette, seedOf } = require('./rosette.js');
+assert.strictEqual(rosette('hello'), rosette('hello'), 'same word, same pattern');
+assert.strictEqual(rosette(' Hello '), rosette('hello'), 'capitals and outside spaces are ignored');
+assert.notStrictEqual(rosette('hello'), rosette('hallo'), 'one letter changes it');
+const seen = new Set();
+for (let i = 0; i < 2000; i++) seen.add(seedOf('word' + i));
+assert.strictEqual(seen.size, 2000, '2,000 test words, 2,000 different seeds');
+assert(!/NaN|undefined|Infinity/.test(rosette('', { rings: 99, strands: 'x', ink: 'red"><script>' })), 'bad settings are cleaned up');
+assert(!/script/.test(rosette('<script>', { ink: '"><script>' })), 'nothing typed can end up in the file');
+assert.strictEqual((rosette('a', { rings: 3, strands: 5 }).match(/<path/g) || []).length, 15);
+console.log('All tests passed');
