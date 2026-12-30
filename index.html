@@ -24,8 +24,8 @@ button.b{background:none;color:var(--ink);border-color:var(--dim)}
 main{display:grid;place-items:center;padding:clamp(16px,3vw,48px)}
 #art{width:min(100%,calc(100vh - 80px),900px)}
 #art svg{display:block;width:100%;height:auto}
-small{color:var(--dim)} a{color:var(--gold)}
-@media(max-width:820px){body{display:flex;flex-direction:column}main{order:-1}#art{width:min(100%,46vh)}form{border:0;border-top:1px solid var(--line)}}
+.about{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,48px);padding:clamp(24px,3vw,48px);background:var(--note);border-top:1px solid var(--line)}.about h2{font:700 24px/1.2 Georgia,serif;margin:0 0 8px}.about p{margin:0}small{color:var(--dim)} a{color:var(--gold)}
+@media(max-width:820px){.about{display:block}.about div{margin-bottom:22px}body{display:flex;flex-direction:column}main{order:-1}#art{width:min(100%,46vh)}form{border:0;border-top:1px solid var(--line)}}
 </style>
 </head>
 <body>
@@ -46,6 +46,11 @@ small{color:var(--dim)} a{color:var(--gold)}
 <p><small>Runs in your browser. Your words aren't sent anywhere. Made by <a href="https://kryptokap.com/" target="_blank" rel="noopener">KryptoKap</a>.</small></p>
 </form>
 <main><div id="art" role="img" aria-label="Rosette made from your word"></div></main>
+<section class="about">
+<div><h2>What this makes</h2><p>The woven circles on banknotes are called guilloche. This draws one from any word. The same word and settings always give the same pattern, and changing one letter gives you a different one.</p></div>
+<div><h2>What people can use it for</h2><p>Certificates, gift vouchers, tickets, play money, stickers and badges. The SVG stays sharp at any size, so use that for printing. The PNG is 2,000 pixels wide.</p></div>
+<div><h2>Free to use</h2><p>Use the pictures anywhere, including paid work. The <a href="https://github.com/kryptokap/banknote-rosette-maker" target="_blank" rel="noopener">code is on GitHub</a>. To see the same style with real numbers in it, look at <a href="https://kryptokap.com/note/" target="_blank" rel="noopener">today's crypto market as a banknote</a>.</p></div>
+</section>
 <script src="rosette.js"></script>
 <script src="page.js"></script>
 </body>
